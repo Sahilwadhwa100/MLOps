@@ -21,4 +21,10 @@ jobs:
 
     - name: Install dependencies
       run: |
-        pip install streamlit scikit-learn
+        pip install streamlit scikit-learn 
+    - name: Run basic test
+      run: |
+        python train_model.py
+
+    - name: Success message
+      run: echo "Pipeline executed successfully!"
